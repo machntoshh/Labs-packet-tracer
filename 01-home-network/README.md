@@ -48,4 +48,4 @@ Montar, configurar e validar uma rede doméstica conectada à Internet, integran
 ---
 
 ## 📂 Arquivos do Lab
-- [`home-network.pkt`](./home-network.pkt) *(arquivo do Cisco Packet Tracer — ajuste o nome se salvou como `.pka`)*
+- [`home-network.pkt`](./home-network.pkt) 
