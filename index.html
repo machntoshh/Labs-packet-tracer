@@ -1,0 +1,352 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eric Marques, Labs de Redes no Cisco Packet Tracer</title>
+  <meta name="description" content="PortfÃ³lio tÃ©cnico de laboratÃ³rios prÃ¡ticos no Cisco Packet Tracer para operaÃ§Ãµes de NOC e SOC N1, com topologias e troubleshooting real.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Pixelify+Sans:wght@500;600&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/page.css">
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteÃºdo</a>
+
+  <header class="site-header">
+    <div class="container masthead">
+      <nav aria-label="NavegaÃ§Ã£o principal">
+        <ul class="nav-links">
+          <li><a href="#labs">LaboratÃ³rios</a></li>
+          <li><a href="#topologia">Topologia</a></li>
+          <li><a href="#incidente">Incidente</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a class="wordmark" href="#main" aria-label="Eric Marques, inÃ­cio">Eric Marques</a>
+
+      <div class="nav-action">
+        <a class="btn btn--nav" href="https://www.linkedin.com/in/eric-marques-gomes-1205381bb" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 id="hero-title">Redes testadas no Packet Tracer.</h1>
+          <p class="lead">Labs prÃ¡ticos de NOC e SOC N1 com diagnÃ³stico real de incidentes.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="https://www.linkedin.com/in/eric-marques-gomes-1205381bb" target="_blank" rel="noopener noreferrer">Abrir LinkedIn</a>
+            <a class="btn" href="https://github.com/machntoshh/Labs-packet-tracer" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero__stage" data-slot="hero" data-kind="product" data-alt="DiagnÃ³stico ipconfig /all antes e depois na interface Wireless0 do Lab 01">
+          <div class="diff-panel" id="diff-panel" data-mode="diff">
+            <div class="diff-panel__head">
+              <span class="diff-panel__title">DiagnÃ³stico Wireless0</span>
+              <span class="diff-panel__file">home-network.pka</span>
+              <div class="seg" role="group" aria-label="Modo de visualizaÃ§Ã£o do diagnÃ³stico">
+                <button class="seg__btn" type="button" data-mode="diff" aria-pressed="true">Diff</button>
+                <button class="seg__btn" type="button" data-mode="before" aria-pressed="false">Falha</button>
+                <button class="seg__btn" type="button" data-mode="after" aria-pressed="false">Resolvido</button>
+              </div>
+            </div>
+
+            <table class="diff-table">
+              <thead>
+                <tr>
+                  <th scope="col">ParÃ¢metro</th>
+                  <th scope="col" class="col-before">Antes</th>
+                  <th scope="col" class="col-after">Depois</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="diff-table__key">IPv4 Address</td>
+                  <td class="measured val-before col-before">0.0.0.0</td>
+                  <td class="measured val-after col-after">192.168.0.3</td>
+                </tr>
+                <tr>
+                  <td class="diff-table__key">Subnet Mask</td>
+                  <td class="measured val-before col-before">0.0.0.0</td>
+                  <td class="measured val-after col-after">255.255.255.0</td>
+                </tr>
+                <tr>
+                  <td class="diff-table__key">Default Gateway</td>
+                  <td class="measured val-before col-before">0.0.0.0</td>
+                  <td class="measured val-after col-after">192.168.0.1</td>
+                </tr>
+                <tr>
+                  <td class="diff-table__key">DNS Servers</td>
+                  <td class="measured val-before col-before">0.0.0.0</td>
+                  <td class="measured val-after col-after">209.165.200.230</td>
+                </tr>
+                <tr>
+                  <td class="diff-table__key">HTTP Check</td>
+                  <td class="measured val-before col-before">Host Name Unresolved</td>
+                  <td class="measured val-after col-after">skillsforall.srv OK</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="diff-panel__meta">
+              <div class="meta-item">
+                <span class="meta-item__label">Interface</span>
+                <span class="meta-item__val measured val-neutral">0001.C906.1E94</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-item__label">Comando</span>
+                <span class="meta-item__val measured">ipconfig /renew</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-item__label">Analista</span>
+                <span class="meta-item__val">Eric Marques</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--index" id="labs" aria-labelledby="labs-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="labs-title">LaboratÃ³rios e artefatos</h2>
+          <p class="lead">Cada prÃ¡tica documenta topologia, configuraÃ§Ã£o, evidÃªncia e arquivo executÃ¡vel.</p>
+        </div>
+
+        <table class="index-list">
+          <thead>
+            <tr>
+              <th scope="col">Item</th>
+              <th scope="col">PrÃ¡tica</th>
+              <th scope="col">Escopo tÃ©cnico</th>
+              <th scope="col">Acesso</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="index-list__id">01</td>
+              <td class="index-list__name">Rede domÃ©stica WAN e WLAN</td>
+              <td class="index-list__detail">Cable Modem, Wireless Router, DHCP, cabeamento coaxial e Ethernet</td>
+              <td><a class="inline-link" href="./01-home-network/home-network.pka" download>Baixar .pka</a></td>
+            </tr>
+            <tr>
+              <td class="index-list__id">02</td>
+              <td class="index-list__name">Incidente Host Name Unresolved</td>
+              <td class="index-list__detail">InvestigaÃ§Ã£o com ipconfig /all, renovaÃ§Ã£o DHCP e validaÃ§Ã£o DNS</td>
+              <td><a class="inline-link" href="#incidente">Ver registro</a></td>
+            </tr>
+            <tr>
+              <td class="index-list__id">03</td>
+              <td class="index-list__name">RepositÃ³rio Labs-packet-tracer</td>
+              <td class="index-list__detail">README tÃ©cnico, topologia, evidÃªncias e histÃ³rico de estudos NetAcad</td>
+              <td><a class="inline-link" href="https://github.com/machntoshh/Labs-packet-tracer" target="_blank" rel="noopener noreferrer">Abrir GitHub</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section--showcase" id="topologia" aria-labelledby="topologia-title">
+      <div class="container">
+        <div class="section-head--stack">
+          <h2 id="topologia-title">Topologia e capturas do Packet Tracer</h2>
+          <p class="lead">EvidÃªncias extraÃ­das diretamente do ambiente apÃ³s a validaÃ§Ã£o completa da rede.</p>
+        </div>
+
+        <div class="showcase">
+          <figure class="capture-fig">
+            <div class="capture-fig__frame" data-slot="topology" data-kind="product" data-alt="Topologia completa da rede domÃ©stica no Cisco Packet Tracer">
+              <img src="./01-home-network/img/topologia.png" width="1438" height="738" loading="lazy" alt="Topologia do Lab 01 no Cisco Packet Tracer com ISP, Cable Splitter, Cable Modem, Wireless Router, Office PC, Bedroom PC e Laptop conectados">
+            </div>
+            <figcaption>Topologia do Lab 01: ISP, Cable Splitter, Cable Modem, Home Wireless Router, Office PC, Bedroom PC e Laptop.</figcaption>
+          </figure>
+
+          <div class="showcase__pair">
+            <figure class="capture-fig">
+              <div class="capture-fig__frame" data-slot="ipconfig" data-kind="product" data-alt="SaÃ­da do comando ipconfig /all no Laptop do Packet Tracer">
+                <img src="./01-home-network/img/conexao.png" width="624" height="251" loading="lazy" alt="Terminal do Packet Tracer exibindo ipconfig /all com IPv4 192.168.0.3, Gateway 192.168.0.1 e DNS 209.165.200.230">
+              </div>
+              <figcaption>SaÃ­da real do ipconfig /all na interface Wireless0 apÃ³s concessÃ£o DHCP.</figcaption>
+            </figure>
+
+            <figure class="capture-fig">
+              <div class="capture-fig__frame" data-slot="browser" data-kind="product" data-alt="Navegador do Laptop acessando http://skillsforall.srv">
+                <img src="./01-home-network/img/evidencia.png" width="939" height="713" loading="lazy" alt="Web Browser do Laptop no Cisco Packet Tracer abrindo http://skillsforall.srv com a mensagem Welcome to Skills For All">
+              </div>
+              <figcaption>Acesso HTTP confirmado em http://skillsforall.srv pelo Laptop sem fio.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--incident" id="incidente" aria-labelledby="incidente-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="incidente-title">Registro do incidente N1</h2>
+          <p class="lead">Triagem em quatro etapas no formato usado em plantÃµes de suporte e NOC.</p>
+        </div>
+
+        <div class="switcher" data-switch>
+          <div class="switcher__bar">
+            <span class="diff-panel__title">Ticket Lab 01</span>
+            <div class="seg" role="tablist" aria-label="Etapas do troubleshooting">
+              <button class="seg__btn" role="tab" type="button" id="tab-sintoma" aria-selected="true" aria-controls="panel-sintoma">Sintoma</button>
+              <button class="seg__btn" role="tab" type="button" id="tab-investigacao" aria-selected="false" aria-controls="panel-investigacao" tabindex="-1">InvestigaÃ§Ã£o</button>
+              <button class="seg__btn" role="tab" type="button" id="tab-causa" aria-selected="false" aria-controls="panel-causa" tabindex="-1">Causa raiz</button>
+              <button class="seg__btn" role="tab" type="button" id="tab-resolucao" aria-selected="false" aria-controls="panel-resolucao" tabindex="-1">ResoluÃ§Ã£o</button>
+            </div>
+          </div>
+
+          <div class="switcher__panel" role="tabpanel" id="panel-sintoma" aria-labelledby="tab-sintoma">
+            <h3>Falha de resoluÃ§Ã£o DNS no cliente sem fio</h3>
+            <div>
+              <p>Ao tentar abrir http://skillsforall.srv no navegador do Wireless Laptop, o cliente retornou Host Name Unresolved enquanto a estaÃ§Ã£o cabeada acessava a rede sem falhas.</p>
+              <div class="switcher__code">GET http://skillsforall.srv &gt; Host Name Unresolved</div>
+            </div>
+          </div>
+
+          <div class="switcher__panel" role="tabpanel" id="panel-investigacao" aria-labelledby="tab-investigacao">
+            <h3>InspeÃ§Ã£o da interface Wireless0</h3>
+            <div>
+              <p>A execuÃ§Ã£o de ipconfig /all no Command Prompt revelou ausÃªncia total de endereÃ§amento IPv4, gateway padrÃ£o e servidor DNS na interface sem fio do laptop.</p>
+              <div class="switcher__code">IPv4: 0.0.0.0 | Gateway: 0.0.0.0 | DNS: 0.0.0.0 | DHCP: 192.168.0.1</div>
+            </div>
+          </div>
+
+          <div class="switcher__panel" role="tabpanel" id="panel-causa" aria-labelledby="tab-causa">
+            <h3>ConcessÃ£o DHCP nÃ£o concluÃ­da</h3>
+            <div>
+              <p>Sem associaÃ§Ã£o ativa e sem lease DHCP entregue pelo Home Wireless Router, o laptop nÃ£o possuÃ­a rota de saÃ­da nem servidor DNS para traduzir o nome do host.</p>
+              <div class="switcher__code">Root cause: interface Wireless0 sem lease DHCP vÃ¡lido</div>
+            </div>
+          </div>
+
+          <div class="switcher__panel" role="tabpanel" id="panel-resolucao" aria-labelledby="tab-resolucao">
+            <h3>RenovaÃ§Ã£o DHCP e acesso validado</h3>
+            <div>
+              <p>ApÃ³s confirmar a associaÃ§Ã£o Wi-Fi e renovar o endereÃ§o com ipconfig /renew, o laptop recebeu IPv4, gateway e DNS vÃ¡lidos, carregando skillsforall.srv com sucesso.</p>
+              <div class="switcher__code">IPv4: 192.168.0.3 | Gateway: 192.168.0.1 | DNS: 209.165.200.230</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--band" id="contato" aria-labelledby="contato-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <h2 id="contato-title">Conversar sobre vagas N1, NOC ou SOC</h2>
+          <p class="lead">Diadema, SP. DisponÃ­vel para trabalho remoto, hÃ­brido ou presencial em SÃ£o Paulo e ABC.</p>
+          <a class="btn btn--primary" href="https://www.linkedin.com/in/eric-marques-gomes-1205381bb" target="_blank" rel="noopener noreferrer">Abrir LinkedIn</a>
+        </div>
+
+        <dl class="contact-dl">
+          <div class="contact-dl__row">
+            <dt>LinkedIn</dt>
+            <dd><a class="inline-link" href="https://www.linkedin.com/in/eric-marques-gomes-1205381bb" target="_blank" rel="noopener noreferrer">linkedin.com/in/eric-marques-gomes-1205381bb</a></dd>
+          </div>
+          <div class="contact-dl__row">
+            <dt>GitHub</dt>
+            <dd><a class="inline-link" href="https://github.com/machntoshh/Labs-packet-tracer" target="_blank" rel="noopener noreferrer">github.com/machntoshh/Labs-packet-tracer</a></dd>
+          </div>
+          <div class="contact-dl__row">
+            <dt>E-mail</dt>
+            <dd><a class="inline-link" href="mailto:erimgomess@gmail.com">erimgomess@gmail.com</a></dd>
+          </div>
+          <div class="contact-dl__row">
+            <dt>Telefone</dt>
+            <dd class="measured"><a class="inline-link" href="tel:+5511946742932">+55 (11) 94674-2932</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>NavegaÃ§Ã£o</h3>
+          <ul>
+            <li><a href="#labs">LaboratÃ³rios</a></li>
+            <li><a href="#topologia">Topologia</a></li>
+            <li><a href="#incidente">Incidente</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>RepositÃ³rio</h3>
+          <ul>
+            <li><a href="https://github.com/machntoshh/Labs-packet-tracer" target="_blank" rel="noopener noreferrer">GitHub Labs-packet-tracer</a></li>
+            <li><a href="./01-home-network/home-network.pka" download>Baixar home-network.pka</a></li>
+            <li><a href="./01-home-network/README.md">README do Lab 01</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contato</h3>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/eric-marques-gomes-1205381bb" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:erimgomess@gmail.com">erimgomess@gmail.com</a></li>
+            <li><a href="tel:+5511946742932">+55 (11) 94674-2932</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-base">
+        <span>Eric Marques Gomes, CiÃªncia da ComputaÃ§Ã£o (UNIP) e Google Cybersecurity.</span>
+        <span>Diadema, SP</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const panel = document.getElementById('diff-panel');
+      if (panel) {
+        const buttons = panel.querySelectorAll('.seg__btn');
+        buttons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            panel.dataset.mode = btn.dataset.mode;
+            buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          });
+        });
+      }
+
+      document.querySelectorAll('[data-switch]').forEach((sw) => {
+        const tabs = Array.from(sw.querySelectorAll('[role="tab"]'));
+        const panels = Array.from(sw.querySelectorAll('[role="tabpanel"]'));
+        const activate = (idx, focusTab) => {
+          tabs.forEach((t, i) => {
+            const on = i === idx;
+            t.setAttribute('aria-selected', String(on));
+            t.tabIndex = on ? 0 : -1;
+            if (panels[i]) panels[i].hidden = !on;
+          });
+          if (focusTab) tabs[idx].focus();
+        };
+        activate(0, false);
+        tabs.forEach((tab, idx) => {
+          tab.addEventListener('click', () => activate(idx, false));
+          tab.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') { e.preventDefault(); activate((idx + 1) % tabs.length, true); }
+            if (e.key === 'ArrowLeft') { e.preventDefault(); activate((idx - 1 + tabs.length) % tabs.length, true); }
+            if (e.key === 'Home') { e.preventDefault(); activate(0, true); }
+            if (e.key === 'End') { e.preventDefault(); activate(tabs.length - 1, true); }
+          });
+        });
+      });
+    })();
+  </script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+  document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
