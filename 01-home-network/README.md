@@ -48,4 +48,4 @@ Montar, configurar e validar uma rede doméstica conectada à Internet, integran
 ---
 
 ## 📂 Arquivos do Lab
-- [`home-network.pkt`](./home-network.pkt) 
+- [`home-network.pka`](./home-network.pka) 
